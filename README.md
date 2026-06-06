@@ -4,9 +4,9 @@ I am not a software developer.
 
 That feels like an important thing to say early, partly as a warning, partly as a confession, and partly because it explains almost everything on this page.
 
-I work in international education, but somewhere along the way I became fascinated by the world of AI.  The wonderful new tool that leveraged every humans personal sillsets, made possible things that most people get used to keeping in the realm of "...if only."  
+I work in international education, but somewhere along the way I became fascinated by the world of AI — this wonderful new tool that seems to extend every person’s own skills, and makes possible things that most of us had quietly kept in the realm of “if only.”
 
-And then I stumbled across AI-assisted coding - The facinating possibilities in the work of creating small apps, dashboards, automation, and the slightly dangerous pleasure of asking, “I wonder if I can build this myself?”
+And then I stumbled across AI-assisted coding: the fascinating possibilities of creating small apps, dashboards, automation, and the slightly dangerous pleasure of asking, “I wonder if I can build this myself?”
 
 Apparently, quite often, the answer is: yes — but not without breaking it several times first.
 
@@ -26,7 +26,7 @@ I wanted something simpler, but also more personal. Something that worked the wa
 
 So I thought I would try building one.
 
-This turned into a several-month project that happily occupied much of my spare time. I started building it before my grandson was born, continued after he arrived, and was still tinkering with it when he was a good three months old and already far more charming than anything I could put on a phone screen. Along the way, I rediscovered the joy little babies bring into a family, watched my daughter grow into a fiercely protective and wonderfully mature mother overnight, and also learnt about the Google Play Console, Firebase, Cloud Firestore, security rules, SHA fingerprints, app signing, permissions, public repositories, bot scans, and the general nervousness that comes from realizing that “just making an app” involves many quiet background systems that the user never sees.
+This turned into a several-month project that happily occupied much of my spare time. I started building it before my grandson was born, continued after he arrived, and was still tinkering with it when he was a good three months old and already far more charming than anything I could put on a phone screen. Along the way, I rediscovered the joy that little babies bring into a family, watched my daughter grow into a fiercely protective and wonderfully mature mother overnight, and also learnt about the Google Play Console, Firebase, Cloud Firestore, security rules, SHA fingerprints, app signing, permissions, public repositories, bot scans, and the general nervousness that comes from realizing that “just making an app” involves many quiet background systems that the user never sees.
 
 I also learnt a new phrase: **feature creep**.
 
@@ -64,11 +64,11 @@ Still, it was a useful experiment. It helped me understand how much clearer one 
 
 The most serious-looking thing here grew out of a very real work problem.
 
-In my role as recuiter for my university, I needed a better way to keep control over hundreds of applications, each at a different stage of maturity. Some had offers. Some were waiting for payment. Some needed follow-up. Some had replied. Some had not. Some needed more time. Some had deferred. Some had gone silent. Some had agents involved. Some needed student-level communication. Some had contradictory information sitting in different corners of the workflow.
+In my role in student recruitment for my university, I needed a better way to keep control over hundreds of applications, each at a different stage of maturity. Some had offers. Some were waiting for payment. Some needed follow-up. Some had replied. Some had not. Some needed more time. Some had deferred. Some had gone silent. Some had agents involved. Some needed student-level communication. Some had contradictory information sitting in different corners of the workflow.
 
 A spreadsheet could hold the data, but it could not really manage the situation.
 
-Before building anything, though, I had to understand the privacy problem properly. This involved learning how to keep confidential data local, how to sandbox the work, and how to make sure that sensitive information did not leave my laptop.  This was some amazing learning on how confidentiality can actually be a real thing.
+Before building anything, though, I had to understand the privacy problem properly. This involved learning how to keep confidential data local, how to sandbox the work, and how to make sure that sensitive information did not leave my laptop.  It was also a surprisingly useful education in how confidentiality can move from being a policy word to something very practical and real.
 
 And that became the first real rule of the project: useful automation is not useful if it is careless with data.
 
@@ -146,5 +146,7 @@ Some may contain evidence that I should have stopped three features earlier.
 But all of them come from curiosity, practical need, and the simple pleasure of making something work.
 
 Some of them may also have been built in the quiet hours between family life, work, and the small dictatorship of a baby who quite rightly believes he is the main project now.
+
+---
 
 That, for now, is enough.
